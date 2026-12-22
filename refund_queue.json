@@ -1,0 +1,9 @@
+[
+  {
+    "request_id": "R0001",
+    "order_id": "A1001",
+    "amount": 180,
+    "reason": "Headphones broke",
+    "status": "pending"
+  }
+]
